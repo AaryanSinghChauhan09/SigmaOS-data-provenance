@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-provenance-maintenance
-description: Maintain SigmaOS-data-provenance (system): data provenance model.
+description: "Maintain SigmaOS-data-provenance (system): data provenance model."
 ---
 
 # SigmaOS-data-provenance Maintenance & Parity Skill
