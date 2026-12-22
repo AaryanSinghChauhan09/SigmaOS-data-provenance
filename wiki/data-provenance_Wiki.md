@@ -4,7 +4,7 @@ data provenance model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-provenance`
 - **Maturity:** Implemented
 - **Language:** rust
 
